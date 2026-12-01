@@ -13,7 +13,7 @@ The-Y CRM is a shared inbox for phone calls, WhatsApp, email and web chat, with 
 - **Listed in:** the official MCP Registry as `at.the-y/crm`, and the Claude directory as a community connector: https://claude.ai/directory/the-y-crm
 - **Website and full guide:** https://the-y.at/en/crm/mcp/?src=github-1117-eintrag
 - **As of:** The-Y CRM 1.1.68.4 (16 November 2026)
-- **Status:** alpha. Features and limits still change; known issues are public: https://the-y.at/en/known-issues/?src=github-1117-eintrag
+- **Status:** beta (since December 2026). Features and limits still change; known issues are public: https://the-y.at/en/known-issues/?src=github-1117-eintrag
 
 [Deutsch weiter unten](#deutsch)
 
@@ -192,7 +192,7 @@ Guide: https://the-y.at/en/docs/self-host/?src=github-1117-eintrag
 The MCP server is included in every plan at no extra cost.
 
 - **Free:** up to 3 users.
-- **Cloud Pro:** €20/month per company, all users and brands (alpha and beta price).
+- **Cloud Pro:** €20/month per company, all users and brands (beta price – yours to keep after launch).
 - Self-hosted licences: https://the-y.at/en/crm/costs/?src=github-1117-eintrag
 
 ---
@@ -243,7 +243,7 @@ The-Y CRM ist ein gemeinsamer Posteingang für Anrufe, WhatsApp, E-Mail und Web-
 - **Rechte:** „Lesen und Entwürfe schreiben“ (Standard), „Einrichten“, und „Darf Nachrichten an Kunden senden“ als eigener Haken
 - **Kann nicht:** löschen, anrufen, nach außen weiterleiten, WhatsApp verbinden, Passwörter sehen, Einwilligungen setzen
 - **Daten:** auf unserem Server in Wien (EU) oder auf deinem eigenen. Was die KI liest, geht an den Anbieter des KI-Programms. Datenschutz: https://the-y.at/datenschutz/#mcp
-- **Preis:** In jedem Tarif enthalten. Free bis 3 Nutzer, Cloud Pro 20 €/Monat pro Unternehmen, alle Nutzer und Marken (Alpha- und Beta-Preis).
+- **Preis:** In jedem Tarif enthalten. Free bis 3 Nutzer, Cloud Pro 20 €/Monat pro Unternehmen, alle Nutzer und Marken (Beta-Preis – bleibt dir auch nach dem Live-Start).
 - **Anleitung auf Deutsch:** https://the-y.at/crm/mcp/?src=github-1117-eintrag
-- **Stand:** The-Y CRM 1.1.68.4, Alpha
+- **Stand:** The-Y CRM 1.1.68.4 (Inhalt mit dieser Version geprüft); seit Dezember 2026 Beta
 - **Fragen:** gern in den [Discussions](https://github.com/The-Y-CRM/the-y-crm-mcp/discussions) (Kategorie Q&A). Fehler in dieser Doku bitte als [Issue](https://github.com/The-Y-CRM/the-y-crm-mcp/issues). Zu deinem Konto: office@the-y.at
